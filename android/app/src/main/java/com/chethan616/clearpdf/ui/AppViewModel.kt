@@ -147,7 +147,7 @@ class AppViewModel(app: Application, private val saved: SavedStateHandle) : Andr
         tell(text(R.string.crash_last_time), text(R.string.crash_share)) {
             val send = android.content.Intent(android.content.Intent.ACTION_SEND)
                 .setType("text/plain")
-                .putExtra(android.content.Intent.EXTRA_SUBJECT, "Artefact crash report")
+                .putExtra(android.content.Intent.EXTRA_SUBJECT, "Folio crash report")
                 .putExtra(android.content.Intent.EXTRA_TEXT, report)
             runCatching { activity.startActivity(android.content.Intent.createChooser(send, null)) }
         }

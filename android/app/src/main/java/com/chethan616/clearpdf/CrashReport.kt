@@ -19,7 +19,7 @@ object CrashReport {
             runCatching {
                 val version = runCatching { app.packageManager.getPackageInfo(app.packageName, 0).versionName }.getOrNull()
                 val text = buildString {
-                    appendLine("Artefact $version")
+                    appendLine("Folio $version")
                     appendLine("Android ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT}), ${Build.MANUFACTURER} ${Build.MODEL}")
                     val am = app.getSystemService(android.app.ActivityManager::class.java)
                     if (am != null) {

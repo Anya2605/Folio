@@ -387,6 +387,17 @@ fun HomeScreen(vm: AppViewModel, desk: DeskState, folderId: String? = null) {
                     if (inFolder) FolderEmpty(vm, folder) else DeskEmpty(vm, filter, desk)
                 }
             }
+            if (!inFolder) {
+                item(key = "footer", span = StaggeredGridItemSpan.FullLine) {
+                    Text(
+                        stringResource(R.string.app_attribution),
+                        style = ClearType.Caption,
+                        color = clear.inkSoft,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier.fillMaxWidth().padding(top = 8.dp, bottom = 4.dp),
+                    )
+                }
+            }
         }
     }
 
